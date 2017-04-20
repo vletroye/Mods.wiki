@@ -1,7 +1,7 @@
 ![](http://i.imgur.com/AMGwFll.png)
 
 This project has been created as a workaround for the lack of “Custom Shortcut on Synology Desktop”.
-See the Feature Request here: <http://forum.synology.com/enu/viewtopic.php?f=3&t=93823>
+See the Feature Request here: 
 
 It was first aimed at opening URL’s in new Tabs. It has next been extended to run Shell Scripts and to open web pages (php or html) in floating popup windows on DSM’s desktop.
 
@@ -42,7 +42,7 @@ here is next an icon which executes a simple Shell Command ‘ps -gaceux’ has 
 
  
 
-And finally, here is the free web application [php Server Monitor]&nb
+And finally, here is the free web application [php Server Monitor]
 
   [Init\_3rdParty]: https://www.cphub.net/?id=40&pid=594 "Init_3rdParty"
-  [php Server Monitor]: https://www.phpservermonitor.org/ "php Server Monitor"
+  [php Server Monitor]: https://www.phpservermonitor.org "php Server Monitor"
