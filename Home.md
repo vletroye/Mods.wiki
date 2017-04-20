@@ -1,4 +1,4 @@
-![](http://i.imgur.com/AMGwFll.png)
+![](http://i.imgur.com/AMGwFll.png) MODS   My Own DSM Shortcuts Packager for Synology
 
 This project has been created as a workaround for the lack of “Custom Shortcut on Synology Desktop”.
 See the Feature Request here: 
@@ -9,7 +9,7 @@ Finally, it has been completed with support to create actual packages for Synolo
 
 Mods is a Windows Applications. 
 
-<img src="http://i.imgur.com/4q6idMy.png" width="540" height="478" />
+![](http://i.imgur.com/4q6idMy.png)
 
 Package created with Mods can add several shortcuts in DSM’s menu to open URLs, WebApps or Shell Scripts:
 
@@ -32,6 +32,7 @@ Notice:
 -   Mods is only tested on my DS1815+ with DSM 6.x
 
 Here bellow, a shortcut to my blog has been added in DSM’s main menu. I did next drag & drop it onto DSM’s desktop to create a shortcut there.
+
 <img src="http://i.imgur.com/zGddwbw.png" alt="My Own DSM Shortcuts" width="600" height="351" />
 
  
