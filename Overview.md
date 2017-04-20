@@ -1,25 +1,39 @@
+## Main Screen
 
-<span style="text-decoration:underline">**Main Screen**</span>
+In the main screen, you can:
+* configure your Package with main information and 
+* add one item for each shortcut to be added into your DSM
 
-Configure here your Package with main information and add one item for each shortcut to be added into your DSM (items can be Url’s, Shell Scripts or php/html applications)
+Items can be:
+* Url’s, 
+* Shell Scripts or 
+* php/html applications
 
 <img src="http://i.imgur.com/4q6idMy.png?1" width="600" height="501" />
-
  
 
-<span style="text-decoration:underline">**Script Editor**</span>
+## Script Editor
 
-You can edit you Shell Scripts within an editor with syntax highlighting, based on ScintillaNet. Those Shell Scripts can be either items to be added as shortcuts onto your DSM or start/stop and pre/post-install/uninstall/upgrade Scripts to be used by your package (see next screenshot for the menu to add such Scripts). 
+You can edit your Shell Scripts within an editor with syntax highlighting, based on ScintillaNet. Those Shell Scripts can be:
+* either items to be added as shortcuts onto your DSM 
+* or start/stop and pre/post-install/uninstall/upgrade Scripts to be used by your package (see next screenshot for the menu to add such Scripts). 
 
 <img src="http://i.imgur.com/9XYjs0W.png" width="600" height="324" />
 
-<span style="text-decoration:underline">**Runner Editor**</span>
+
+## Runner Editor
 
 A default Php Scripts is used to execute the Shell Scripts on your NAS and display the output in real time. I named that Php Script a “runner”. A custom Runner can be created for each Shell Script (See the tab “Runner Editor” in the screenshot above).
 
-<span style="text-decoration:underline">**Wizard Editor**</span>
 
-You can add install, uninstall or upgrade Wizards (UI) into your package and edit those Wizards with an Editor based on ZeToken’s Json Editor. Don’t worry, context menu will guide you in adding Steps in your wizards and Items in those Steps (like Text Boxes, Combo Boxes, Radio Buttons, Check Boxes, Password Boxes).
+## Wizard Editor
+
+You can add "Wizards UI" in your package, such as :
+* install Wizards, 
+* uninstall Wizards or 
+* upgrade Wizards 
+
+Next, using an Editor based on ZeToken’s Json Editor, you can edit those Wizards. Context menus will guide you in adding Steps in your wizards and Items in those Steps (like Text Boxes, Combo Boxes, Radio Buttons, Check Boxes, Password Boxes).
 
 (Notice the menu to Edit the Default Runner, Start/Stop Scripts and Pre/Post install/uninstall/upgrade Scripts mentioned upper). 
 
@@ -27,6 +41,6 @@ You can add install, uninstall or upgrade Wizards (UI) into your package and edi
 
  
 
-Latest versions of the Wizard Editor (Alpha 7.3) comes with JSON Syntax highlighting, and Wizard Preview.
+The Wizard Editor comes with JSON Syntax highlighting and Wizard Preview.
 
 <img src="http://i.imgur.com/AOMqaWp.png" width="600" height="396" />
