@@ -1,4 +1,4 @@
-![](http://i.imgur.com/AMGwFll.png) MODS   My Own DSM Shortcuts Packager for Synology
+![](http://i.imgur.com/AMGwFll.png) **MODS - Own DSM Shortcuts Packager for Synology**
 
 This project has been created as a workaround for the lack of “Custom Shortcut on Synology Desktop”.
 See the Feature Request here: 
@@ -45,4 +45,4 @@ here is next an icon which executes a simple Shell Command ‘ps -gaceux’ has 
 
 And finally, here is the free web application [php Server Monitor](https://www.phpservermonitor.org) deployed within DSM via a Package made with Mods, and displayed in a popup/floating windows. 
 
-<img src="http://i.imgur.com/G3F775E.png?1" alt="php Server Monitor" width="600" height="380">
+![](http://i.imgur.com/G3F775E.png?1)
