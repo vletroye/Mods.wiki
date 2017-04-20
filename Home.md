@@ -28,7 +28,7 @@ Each shortcut can be configured with a custom “title” and “icon”.
 Notice:
 
 -   DSM’s context data (like “current user”) cannot be passed as parameters on the URL. The URLs are static.
--   The third party package [Init\_3rdParty] is mandatory.
+-   The third party package [Init 3rd Party](https://www.cphub.net/?id=40&pid=5) is mandatory.
 -   Mods is only tested on my DS1815+ with DSM 6.x
 
 Here bellow, a shortcut to my blog has been added in DSM’s main menu. I did next drag & drop it onto DSM’s desktop to create a shortcut there.
