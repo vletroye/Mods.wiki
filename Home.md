@@ -33,13 +33,13 @@ Notice:
 
 Here bellow, a shortcut to my blog has been added in DSM’s main menu. I did next drag & drop it onto DSM’s desktop to create a shortcut there.
 
-<img src="http://i.imgur.com/zGddwbw.png" alt="My Own DSM Shortcuts" width="600" height="351" />
+![](http://i.imgur.com/zGddwbw.png)
 
  
 
 here is next an icon which executes a simple Shell Command ‘ps -gaceux’ has been added on DSM’s desktop
 
-<img src="http://i.imgur.com/wnWR5Vx.png" alt="Shell Command" width="600" height="529" />
+![](http://i.imgur.com/wnWR5Vx.png)
 
  
 
