@@ -1,6 +1,6 @@
 ##  Mods Samples
 
-Various dummy samples: https://github.com/vletroye/Mods/blob/master/Various%20Samples/ModsSamples.spk
+Various dummy samples create to illustrate Mods: https://github.com/vletroye/Mods/blob/master/Various%20Samples/ModsSamples.spk
 
 ## Server Monitor
 
