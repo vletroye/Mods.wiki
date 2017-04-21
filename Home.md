@@ -1,48 +1,46 @@
-![](http://i.imgur.com/AMGwFll.png) **MODS - Own DSM Shortcuts Packager for Synology**
+## Main Screen
 
-This project has been created as a workaround for the lack of “Custom Shortcut on Synology Desktop”.
-See the Feature Request here: 
+In the main screen, you can:
+* configure your Package with main information and 
+* add one item for each shortcut to be added into your DSM
 
-It was first aimed at opening URL’s in new Tabs. It has next been extended to run Shell Scripts and to open web pages (php or html) in floating popup windows on DSM’s desktop.
+Items can be:
+* Url’s, 
+* Shell Scripts or 
+* php/html applications
 
-Finally, it has been completed with support to create actual packages for Synology (.spk), embedding web applications and custom installation wizards and scripts.
+<img src="http://i.imgur.com/4q6idMy.png?1" width="600" height="501" />
+ 
 
-Mods is a Windows Applications. 
+## Script Editor
 
-![](http://i.imgur.com/4q6idMy.png)
+You can edit your Shell Scripts within an editor with syntax highlighting, based on ScintillaNet. Those Shell Scripts can be:
+* either items to be added as shortcuts onto your DSM 
+* or start/stop and pre/post-install/uninstall/upgrade Scripts to be used by your package (see next screenshot for the menu to add such Scripts). 
 
-Package created with Mods can add several shortcuts in DSM’s menu to open URLs, WebApps or Shell Scripts:
+<img src="http://i.imgur.com/9XYjs0W.png" width="600" height="324" />
 
--   Urls can be either “relative paths” to websites hosted on the Synology itself or “absolute Uri’s” of any websites hosted on Internet. Clicking on their icons will open the related URL’s in a new browser tab.
--   Shell Scripts are executed by Synology and their outputs are displayed in real time in popup windows (iFrames) on DSM’s Desktop
--   WebApps (set of php and html pages) are embedded in the package and deployed into the Synology. They are also opened in popup windows (iFrames) on DSM’s Desktop.
 
-WebApps or Shell Scripts are only available since the CTP 4.
+## Runner Editor
 
-In addition, one can configure the Package with start/stop scripts, pre/post-install, uninstall and upgrade scripts, as well as install, upgrade and uninstall wizards UI.
+A default Php Scripts is used to execute the Shell Scripts on your NAS and display the output in real time. I named that Php Script a “runner”. A custom Runner can be created for each Shell Script (See the tab “Runner Editor” in the screenshot above).
+
+
+## Wizard Editor
+
+You can add "Wizards UI" in your package, such as :
+* install Wizards, 
+* uninstall Wizards or 
+* upgrade Wizards 
+
+Next, using an Editor based on ZeToken’s Json Editor, you can edit those Wizards. Context menus will guide you in adding Steps in your wizards and Items in those Steps (like Text Boxes, Combo Boxes, Radio Buttons, Check Boxes, Password Boxes).
+
+(Notice the menu to Edit the Default Runner, Start/Stop Scripts and Pre/Post install/uninstall/upgrade Scripts mentioned upper). 
+
+<img src="http://i.imgur.com/5WT5vmx.png" width="600" height="442" />
 
  
 
-Each shortcut can be configured with a custom “title” and “icon”.
+The Wizard Editor comes with JSON Syntax highlighting and Wizard Preview.
 
-Notice:
-
--   DSM’s context data (like “current user”) cannot be passed as parameters on the URL. The URLs are static.
--   The third party package [Init 3rd Party](https://www.cphub.net/?id=40&pid=5) is mandatory.
--   Mods is only tested on my DS1815+ with DSM 6.x
-
-Here bellow, a shortcut to my blog has been added in DSM’s main menu. I did next drag & drop it onto DSM’s desktop to create a shortcut there.
-
-![](http://i.imgur.com/zGddwbw.png)
-
- 
-
-here is next an icon which executes a simple Shell Command ‘ps -gaceux’ has been added on DSM’s desktop
-
-![](http://i.imgur.com/wnWR5Vx.png)
-
- 
-
-And finally, here is the free web application [php Server Monitor](https://www.phpservermonitor.org) deployed within DSM via a Package made with Mods, and displayed in a popup/floating windows. 
-
-![](http://i.imgur.com/G3F775E.png?1)
+<img src="http://i.imgur.com/AOMqaWp.png" width="600" height="396" />
