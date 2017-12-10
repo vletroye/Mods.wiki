@@ -1,7 +1,4 @@
-An overview of Mods is available in the [ReadMe](https://github.com/vletroye/Mods/blob/master/README.md)
-
-# Installation
-## Install my Mods Packager
+# Install my Mods Packager
 
 Mods Packager is a AnyCPU .Net 4.5 Application for Windows. There is currently no Installer. You have to download the last release.zip file from [here](https://github.com/vletroye/Mods/releases) and unzip it into a folder.
 
@@ -25,7 +22,7 @@ When run for the first time, Mods.exe will add several resources in the subfolde
 - backwizard.png: used as background image when rendering installation/uninstallation/upgrade json wizards.
 - default.runner: default script going to be used to run your own script in a floating/popup of the DSM. You can edit that script directly with notepad++ or within Mods Packager.
 
-## Install Packages created with Mods Packager
+# Install Packages created with Mods Packager
 
 Once a Package has been generate with Mods Packager, it can be installed on your DSM. But here are some prerequisite.
 
