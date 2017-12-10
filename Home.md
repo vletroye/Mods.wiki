@@ -1,3 +1,6 @@
+Here is an high level overview of my Mods Packager.
+A more detailed introduction is available in the [ReadMe](https://github.com/vletroye/Mods/blob/master/README.md).
+
 ## Main Screen
 
 In the main screen, you can:
