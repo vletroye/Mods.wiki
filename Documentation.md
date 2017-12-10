@@ -16,9 +16,8 @@ Mods.exe has dependencies on various libraries:
 - [ZTn.Json.Editor](https://github.com/zetoken/JSon-Editor): UI used to edit json string.
 
 Mods.Exe uses various resources located in the subfolder 'Resources':
-- HelpSynoWizard.csv: contains a description of all fields supported in installation/uninstallation/upgrade json wizards. These information come from Synology's [Developer Guide](https://developer.synology.com/developer-guide/synology_package/WIZARD_UIFILES.html). 
+- HelpSynoWizard.csv: contains a description of all fields supported in installation/uninstallation/upgrade json wizards. These information come from Synology's [Developer Guide](https://developer.synology.com/developer-guide/synology_package/WIZARD_UIFILES.html).
 - synology_models.yaml: contains all architectures and models of Synology. You can edit that file or take the latest version from the [SSPKS Package](https://github.com/jdel/sspks/find/master).
-
 - Pack.cmd and Unpack.cmd: used to pack all Package's files into a new SPK or to unpack all files from an existing SPK.
 - 7z.exe and 7z.dll: required to pack or unpack files
 
@@ -26,3 +25,29 @@ When run for the first time, Mods.exe will add several resources in the subfolde
 - backwizard.png: used as background image when rendering installation/uninstallation/upgrade json wizards.
 - default.runner: default script going to be used to run your own script in a floating/popup of the DSM. You can edit that script directly with notepad++ or within Mods Packager.
 
+## Packages created with Mods Packager
+
+Once a Package has been generate with Mods Packager, it can be installed on your DSM. But here are some prerequisite.
+
+First, you have to install a special package required to run third party packages... For that purpose, add a custom Package Source in your DSM:
+1. Open 'Package Center'.
+2. Click on 'Settings'.
+3. Click on 'Package Sources'.
+4. Click on 'Add'.
+5. Add 'cphub' with 'https://www.cphub.net' as Location.
+
+![](https://i.imgur.com/3jDbPq5.png)
+
+The Package to be installed is [Init 3rdParty](https://www.cphub.net/?p=init3p). Do:
+1. Open 'Package Center'.
+2. Click on 'Community'.
+3. Click on 'Install' under 'Init 3rdParty'.
+
+![](https://i.imgur.com/Q44u7cB.png)
+
+Next, allow installation of your own packages. Do:
+1. Open 'Package Center'
+2. Click on 'Settings'
+3. Select the option 'Any Publisher' in the section 'Trust Level'
+
+![](https://i.imgur.com/sjWnziY.png)
