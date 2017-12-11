@@ -1,5 +1,6 @@
-Here is an high level overview of my Mods Packager.
-A more detailed introduction is available in the [ReadMe](https://github.com/vletroye/Mods/blob/master/README.md).
+Here under is an high level overview of my Mods Packager.
+A more complete introduction is available in the [ReadMe](https://github.com/vletroye/Mods/blob/master/README.md).
+For a more detailed presentation, look a the other pages in this Wiki.
 
 ## Main Screen
 
