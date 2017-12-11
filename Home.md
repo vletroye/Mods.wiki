@@ -1,6 +1,6 @@
-Here under is an high level overview of my Mods Packager.
-A more complete introduction is available in the [ReadMe](https://github.com/vletroye/Mods/blob/master/README.md).
-For a more detailed presentation, look a the other pages in this Wiki.
+Technically said, The purpose of my Mods Packager is to manage [the Structure required to create a Package](https://developer.synology.com/developer-guide/synology_package/package_structure.html) for Synology.
+
+Here under is an high level overview of my Mods Packager. A more complete introduction is available in the [ReadMe](https://github.com/vletroye/Mods/blob/master/README.md). And for a detailed presentation, look a the other pages of this Wiki.
 
 ## Main Screen
 
